@@ -7,7 +7,7 @@ Generador de códigos QR **100% local y sin límites**. Alta calidad para impres
 
 Disponible como aplicación web — no requiere instalar nada.
 
-🔗 **App en producción**: *(URL de Streamlit Cloud — próximamente)*
+🔗 **App en producción**: *([qr-generator-by-pia](https://qr-generator-by-pia.streamlit.app/))*
 
 ---
 
